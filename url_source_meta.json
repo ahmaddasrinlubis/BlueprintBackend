@@ -1,0 +1,364 @@
+{
+  "_source_id": 49,
+  "sources": {
+    "SMIAS Requirements Analysis": {
+      "https://www.atlantis-press.com/article/25882330.pdf": {
+        "id": 1,
+        "publisher": "Atlantis Press",
+        "url": "https://www.atlantis-press.com/article/25882330.pdf",
+        "title": "The Implementation of Asset Management Concept in Educational Institutions",
+        "info": "Research on asset management implementation challenges in Indonesian schools, including infrastructure management principles and asset provisioning processes"
+      },
+      "https://www.researchgate.net/publication/394913255_Assistance_In_School_Asset_Administration_Through_The_Preparation_Of_Room_Inventory_Cards_KIR_At_SD_Negeri_Inpres_Yoka_Pantai_In_Jayapura_City": {
+        "id": 2,
+        "publisher": "ResearchGate",
+        "url": "https://www.researchgate.net/publication/394913255_Assistance_In_School_Asset_Administration_Through_The_Preparation_Of_Room_Inventory_Cards_KIR_At_SD_Negeri_Inpres_Yoka_Pantai_In_Jayapura_City",
+        "title": "Assistance In School Asset Administration Through The Preparation Of Room Inventory Cards KIR",
+        "info": "Details about Room Inventory Cards (KIR) requirements for school asset administration in Indonesian elementary schools, particularly for Special Allocation Fund asset reporting"
+      },
+      "https://smeru.or.id/sites/default/files/publication/rr_bos_synthesis_eng_final.pdf": {
+        "id": 3,
+        "publisher": "SMERU Research Institute",
+        "url": "https://smeru.or.id/sites/default/files/publication/rr_bos_synthesis_eng_final.pdf",
+        "title": "The Use and Usefulness of School Grants: Research from Southeast Asia",
+        "info": "Comprehensive analysis of BOS funding accountability reporting requirements and quarterly disbursement tracking systems for Indonesian schools"
+      },
+      "https://www.researchgate.net/publication/374916835_The_Management_of_Facilities_and_Infrastructures_in_Educational_Institution": {
+        "id": 4,
+        "publisher": "ResearchGate",
+        "url": "https://www.researchgate.net/publication/374916835_The_Management_of_Facilities_and_Infrastructures_in_Educational_Institution",
+        "title": "The Management of Facilities and Infrastructures in Educational Institution",
+        "info": "Analysis of facility and infrastructure management processes in educational institutions, including asset classification and inventory procedures"
+      },
+      "https://conference.um.ac.id/index.php/pses/article/download/9539/3424": {
+        "id": 5,
+        "publisher": "University of Malang",
+        "url": "https://conference.um.ac.id/index.php/pses/article/download/9539/3424",
+        "title": "School Administrative Staff: Duties and Responsibilities in Modern Education",
+        "info": "School administrators' roles and duties in modern education administration, including document management and data support"
+      },
+      "https://education-profiles.org/eastern-and-south-eastern-asia/indonesia/~school-leadership": {
+        "id": 6,
+        "publisher": "Education Profiles",
+        "url": "https://education-profiles.org/eastern-and-south-eastern-asia/indonesia/~school-leadership",
+        "title": "Indonesia | School Leadership",
+        "info": "Principal responsibilities in Indonesian education system including instructional leadership and school management functions"
+      }
+    },
+    "Quality Attributes Analysis for SMIAS": {
+      "https://magdamiu.com/2021/02/22/software-architecture-methodology/": {
+        "id": 7,
+        "publisher": "Magda Miu",
+        "url": "https://magdamiu.com/2021/02/22/software-architecture-methodology/",
+        "title": "Software Architecture Methodology",
+        "info": "Comprehensive overview of PASSME methodology with detailed definitions of Performance, Availability, Scalability, Security, Maintainability, and Extensibility. Provides sample questions for scenario generation and architectural methodology principles."
+      },
+      "https://blog.invgate.com/asset-management-software-schools": {
+        "id": 8,
+        "publisher": "Invgate",
+        "url": "https://blog.invgate.com/asset-management-software-schools",
+        "title": "Asset Management Software For Schools: Top Tools And Key Features",
+        "info": "Detailed analysis of school asset management software requirements including centralized inventory, automated tracking, notifications, reporting, integrations, pricing models, and scalability considerations for different school sizes."
+      },
+      "https://medium.com/@ozlembasabakar/exploring-design-principles-with-solid-modularization-benefits-with-kotlin-examples-43a0054b67be": {
+        "id": 9,
+        "publisher": "Medium - Özlem Başabakar",
+        "url": "https://medium.com/@ozlembasabakar/exploring-design-principles-with-solid-modularization-benefits-with-kotlin-examples-43a0054b67be",
+        "title": "Exploring Design Principles with SOLID: Modularization Benefits With Kotlin Examples",
+        "info": "Detailed explanation of how SOLID principles enhance maintainability and modular design in software architecture. Covers Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion principles with practical benefits."
+      },
+      "https://en.wikipedia.org/wiki/List_of_system_quality_attributes": {
+        "id": 10,
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_system_quality_attributes",
+        "title": "List of system quality attributes",
+        "info": "Overview of system quality attributes classification and their importance in software architecture. Covers performance, availability, scalability, security, maintainability, extensibility and other key attributes."
+      },
+      "https://ilerno.com/what-is-role-based-access-control-rbac-and-why-schools-need-it/": {
+        "id": 11,
+        "publisher": "Ilerno",
+        "url": "https://ilerno.com/what-is-role-based-access-control-rbac-and-why-schools-need-it/",
+        "title": "What is Role-Based Access Control (RBAC) and Why Schools Need It",
+        "info": "Information about RBAC implementation in educational settings, specific security requirements for schools, and role-based access control best practices for educational institutions."
+      }
+    },
+    "DDD Bounded Contexts Analysis for SMIAS": {
+      "https://levelup.gitconnected.com/strategic-ddd-by-example-bounded-contexts-mapping-d94ffcd45954": {
+        "id": 12,
+        "publisher": "LevelUp",
+        "url": "https://levelup.gitconnected.com/strategic-ddd-by-example-bounded-contexts-mapping-d94ffcd45954",
+        "title": "Strategic DDD by Example: Bounded Contexts Mapping",
+        "info": "Detailed strategic DDD examples including bounded context mapping patterns, integration approaches, and practical implementation examples for domain modeling"
+      },
+      "https://sma.dikdasmen.go.id/data/files/Permendikbud%20Nomor%2067%20Tahun%202015%20Tentang%20Inventarisasi%20dan%20Pelaporan%20Barang.pdf": {
+        "id": 13,
+        "publisher": "Kementerian Pendidikan dan Kebudayaan",
+        "url": "https://sma.dikdasmen.go.id/data/files/Permendikbud%20Nomor%2067%20Tahun%202015%20Tentang%20Inventarisasi%20dan%20Pelaporan%20Barang.pdf",
+        "title": "Permendikbud Nomor 67 Tahun 2015 tentang Inventarisasi dan Pelaporan Barang Milik Negara",
+        "info": "Comprehensive Indonesian educational regulation on state-owned asset inventory and reporting procedures, roles, responsibilities, and compliance obligations for schools"
+      },
+      "https://jurnal.polinema.ac.id/index.php/jtim/article/download/1179/889/4179": {
+        "id": 14,
+        "publisher": "Politeknik Kediri",
+        "url": "https://jurnal.polinema.ac.id/index.php/jtim/article/download/1179/889/4179",
+        "title": "Sistem Manajemen Aset Sekolah - Research Paper",
+        "info": "Academic paper detailing school asset management system design, procedures, and requirements based on Indonesian regulations including KIB forms and inventory procedures"
+      },
+      "https://peraturan.bpk.go.id/Download/132930/Permendikbud%20No%2046%20Tahun%202015.pdf": {
+        "id": 15,
+        "publisher": "Kementerian Pendidikan dan Kebudayaan",
+        "url": "https://peraturan.bpk.go.id/Download/132930/Permendikbud%20No%2046%20Tahun%202015.pdf",
+        "title": "Permendikbud Nomor 46 Tahun 2015 tentang Rincian Tugas Unit Kerja",
+        "info": "Indonesian government regulation on administration and documentation management, providing context for administrative requirements in educational institutions"
+      },
+      "https://repositori.kemendikdasmen.go.id/9040/1/KSP_M08.pdf": {
+        "id": 16,
+        "publisher": "Kementerian Pendidikan Dasar dan Menengah",
+        "url": "https://repositori.kemendikdasmen.go.id/9040/1/KSP_M08.pdf",
+        "title": "Modul Kepala Sekolah Pembelajar - Pengelolaan Sarana dan Prasarana",
+        "info": "Learning module for school principals covering facility and infrastructure management procedures, administrative requirements, and operational guidelines"
+      }
+    },
+    "Indonesian Education Regulations Compliance Analysis 2025": {
+      "https://www.abnrlaw.com/lib/files/IND-ENG-UU%2027-2022%20Pelindungan%20Data%20Pribadi%20(ABNR).pdf": {
+        "id": 17,
+        "publisher": "ABNR Law Firm",
+        "url": "https://www.abnrlaw.com/lib/files/IND-ENG-UU%2027-2022%20Pelindungan%20Data%20Pribadi%20(ABNR).pdf",
+        "title": "Law No. 27 of 2022 on Personal Data Protection (UU PDP) - Official Text",
+        "info": "Comprehensive legal framework for personal data protection in Indonesia, including principles, data types, rights of data subjects, obligations of data controllers, and penalties for violations. Contains detailed requirements for data processing and security measures."
+      },
+      "https://peraturan.bpk.go.id/Download/382901/Permendikdasmen-no-8-tahun-2025.pdf": {
+        "id": 18,
+        "publisher": "Ministry of Education and Culture",
+        "url": "https://peraturan.bpk.go.id/Download/382901/Permendikdasmen-no-8-tahun-2025.pdf",
+        "title": "Permendikdasmen No. 8/2025 - Technical Guidelines for BOSP Fund Management",
+        "info": "Detailed technical guidelines for managing BOSP (Bantuan Operasional Satuan Pendidikan) funds including digitalization requirements, data reporting through Aplikasi Dapodik, and compliance obligations for educational institutions in 2025."
+      },
+      "https://jdih.kemenkeu.go.id/api/download/b33cb886-f6a8-481a-bd0c-ec76d3287b7b/KMK~22~Tahun~2025.pdf": {
+        "id": 19,
+        "publisher": "Ministry of Finance",
+        "url": "https://jdih.kemenkeu.go.id/api/download/b33cb886-f6a8-481a-bd0c-ec76d3287b7b/KMK~22~Tahun~2025.pdf",
+        "title": "PMK 22/2025 - Direct Disbursement and Reporting of Non-Physical DAK Funds for Regional Civil Servant Teachers",
+        "info": "Financial management regulations for state civil servant teacher allowances including quarterly disbursement procedures, data management requirements, and reporting obligations. Contains detailed technical implementation requirements for financial systems."
+      },
+      "https://indonesiabusinesspost.com/4813/policy/finance-minister-defends-fluctuating-education-budget-allocation-amid-criticism": {
+        "id": 20,
+        "publisher": "Indonesia Business Post",
+        "url": "https://indonesiabusinesspost.com/4813/policy/finance-minister-defends-fluctuating-education-budget-allocation-amid-criticism",
+        "title": "Finance Minister Defends Fluctuating Education Budget Allocation",
+        "info": "Information about Indonesia's education budget allocation for 2025, specifically 20% of state budget allocated to education totaling Rp 724.3 trillion, with details on funding distribution and program priorities."
+      },
+      "https://www.gasb.org/page/PageContent?pageId=/standards-and-guidance/pronouncements/summary-statement-no-34.html": {
+        "id": 21,
+        "publisher": "GASB",
+        "url": "https://www.gasb.org/page/PageContent?pageId=/standards-and-guidance/pronouncements/summary-statement-no-34.html",
+        "title": "GASB Statement No. 34 - Basic Financial Statements and Management's Discussion and Analysis",
+        "info": "Overview of GASB 34 financial reporting standards for governmental entities, including educational institutions. Covers basic financial statements, management discussion and analysis requirements, and implementation guidelines."
+      },
+      "https://itif.org/publications/2025/06/09/indonesia-data-localization-regulation/": {
+        "id": 22,
+        "publisher": "ITIF",
+        "url": "https://itif.org/publications/2025/06/09/indonesia-data-localization-regulation/",
+        "title": "Indonesia's Data Localization Regulation Analysis",
+        "info": "Overview of Indonesian data localization requirements for private sector, including storage requirements, transfer restrictions, and compliance obligations for electronic system providers in 2025."
+      },
+      "https://www.techinasia.com/news/indonesia-plans-coding-ai-mandatory-schools": {
+        "id": 23,
+        "publisher": "Tech in Asia",
+        "url": "https://www.techinasia.com/news/indonesia-plans-coding-ai-mandatory-schools",
+        "title": "Indonesia Plans to Make Coding and AI Mandatory in Schools",
+        "info": "Information about Indonesian educational technology standards for 2025, including coding and AI mandatory curriculum requirements, digital classroom infrastructure, and technology compliance standards for schools."
+      }
+    },
+    "SMIAS Architectural Patterns Analysis": {
+      "https://declanbright.com/software-architecture-attribute-driven-design/": {
+        "id": 24,
+        "publisher": "Declan Bright",
+        "url": "https://declanbright.com/software-architecture-attribute-driven-design/",
+        "title": "Attribute Driven Design in Software Architecture",
+        "info": "Detailed explanation of ADD 3.1 methodology, 10-step process, architectural drivers, and design documentation approach"
+      },
+      "https://medium.com/oolooroo/a-step-wise-guide-to-architectural-decisions-ee7304871a71": {
+        "id": 25,
+        "publisher": "Medium",
+        "url": "https://medium.com/oolooroo/a-step-wise-guide-to-architectural-decisions-ee7304871a71",
+        "title": "A Step-Wise Guide to Architectural Decisions",
+        "info": "Comprehensive guide to trade-off analysis, architectural pattern selection, and decision matrix methodologies"
+      },
+      "https://medium.com/codex/what-is-better-modular-monolith-vs-microservices-994e1ec70994": {
+        "id": 26,
+        "publisher": "Medium/CodeX",
+        "url": "https://medium.com/codex/what-is-better-modular-monolith-vs-microservices-994e1ec70994",
+        "title": "What is better? Modular Monolith vs Microservices",
+        "info": "Cost and complexity analysis of microservices vs modular monolith for small to medium teams, emphasizing modular monolith benefits"
+      },
+      "https://agilecyber.com/offline-first-asset-management-app-organise-your-things/": {
+        "id": 27,
+        "publisher": "AgileCyber",
+        "url": "https://agilecyber.com/offline-first-asset-management-app-organise-your-things/",
+        "title": "Offline First Asset Management App",
+        "info": "Real-world example of offline-first asset management system with 40% performance improvement, 80% sync error reduction, and 90% offline usability feedback"
+      },
+      "https://medium.com/@jusuftopic/offline-first-architecture-designing-for-reality-not-just-the-cloud-e5fd18e50a79": {
+        "id": 28,
+        "publisher": "Medium",
+        "url": "https://medium.com/@jusuftopic/offline-first-architecture-designing-for-reality-not-just-the-cloud-e5fd18e50a79",
+        "title": "Offline-First Architecture: Designing for Reality, Not Just the Cloud",
+        "info": "Offline-first architecture principles, synchronization strategies, and eventual consistency patterns"
+      },
+      "https://www.gomomento.com/blog/6-common-caching-design-patterns-to-execute-your-caching-strategy/": {
+        "id": 29,
+        "publisher": "Momento",
+        "url": "https://www.gomomento.com/blog/6-common-caching-design-patterns-to-execute-your-caching-strategy/",
+        "title": "6 Common Caching Design Patterns",
+        "info": "Cache-aside patterns, lazy loading strategies, and performance improvement techniques for web applications"
+      }
+    },
+    "SMIAS C4 Model Diagrams": {
+      "docs/architectural_patterns_analysis.md": {
+        "id": 30,
+        "publisher": "SMIAS Architecture Team",
+        "url": "docs/architectural_patterns_analysis.md",
+        "title": "Analisis Pola Arsitektur SMIAS Menggunakan ADD dan Matriks Keputusan",
+        "info": "Architectural analysis using ADD methodology and decision matrix for SMIAS system, establishing Modular Monolith with Event-Driven Components as core architecture pattern"
+      },
+      "docs/ddd_bounded_contexts_analysis.md": {
+        "id": 31,
+        "publisher": "SMIAS DDD Team",
+        "url": "docs/ddd_bounded_contexts_analysis.md",
+        "title": "Analisis DDD dan Bounded Contexts untuk SMIAS",
+        "info": "Comprehensive Domain-Driven Design analysis defining 6 bounded contexts (AssetManagement, UserAccess, MaintenanceScheduling, Reporting, Compliance, Notification) and their integration patterns"
+      },
+      "docs/architecture_decision_records.md": {
+        "id": 32,
+        "publisher": "SMIAS Technical Committee",
+        "url": "docs/architecture_decision_records.md",
+        "title": "Architecture Decision Records (ADR) - SMIAS System",
+        "info": "Architecture Decision Records documenting key technical decisions including offline-first event sourcing, React PWA frontend, Spring Boot backend, MySQL database, and Indonesian regulatory compliance"
+      },
+      "docs/c4_model_diagrams.md": {
+        "id": 39,
+        "publisher": "SMIAS Architecture Team",
+        "url": "docs/c4_model_diagrams.md",
+        "title": "C4 Model SMIAS - Complete Visual Documentation",
+        "info": "Complete C4 Model diagrams documentation with actual Mermaid syntax code and rendered images for Levels 1-4, including System Context, Container, Component, and Code Structure diagrams with Indonesian adaptations"
+      }
+    },
+    "Programming Paradigms and Algorithms Analysis for SMIAS": {
+      "https://blog.pixelfreestudio.com/best-practices-for-pwa-offline-caching-strategies/": {
+        "id": 33,
+        "publisher": "Pixel Free Studio",
+        "url": "https://blog.pixelfreestudio.com/best-practices-for-pwa-offline-caching-strategies/",
+        "title": "Best Practices for PWA Offline Caching Strategies",
+        "info": "Comprehensive guide to PWA offline caching strategies including service workers, cache-first, network-first, stale-while-revalidate, and cache versioning techniques"
+      },
+      "https://www.baeldung.com/java-hashmap-optimize-performance": {
+        "id": 34,
+        "publisher": "Baeldung",
+        "url": "https://www.baeldung.com/java-hashmap-optimize-performance",
+        "title": "Optimizing HashMap's Performance",
+        "info": "Performance optimization techniques for HashMap in Java including bucket to tree transformation in Java 8+ and best practices for memory management"
+      },
+      "https://stackoverflow.com/questions/62384032/how-do-you-get-indonesian-rupiah-currency-formater-with-getcurrencyinstance-in": {
+        "id": 35,
+        "publisher": "Stack Overflow",
+        "url": "https://stackoverflow.com/questions/62384032/how-do-you-get-indonesian-rupiah-currency-formater-with-getcurrencyinstance-in",
+        "title": "How do you get Indonesian Rupiah currency formatter with getCurrencyInstance",
+        "info": "Indonesian currency formatting using NumberFormat with Locale ID, IDR formatting best practices, and locale-specific formatting techniques"
+      },
+      "https://medium.com/@qingedaig/java-21-new-features-43366e8442d2": {
+        "id": 36,
+        "publisher": "Java Tech Online",
+        "url": "https://medium.com/@qingedaig/java-21-new-features-43366e8442d2",
+        "title": "Java 21 New Features",
+        "info": "Java 21 new features including virtual threads, record patterns, pattern matching for switches, and functional programming improvements"
+      },
+      "https://dev.to/haraf/java-performance-tuning-list-vs-set-vs-hashmap-with-real-world-examples-4abp": {
+        "id": 37,
+        "publisher": "Medium",
+        "url": "https://dev.to/haraf/java-performance-tuning-list-vs-set-vs-hashmap-with-real-world-examples-4abp",
+        "title": "Java Performance Tuning: List vs Set vs HashMap with Real-World Examples",
+        "info": "Performance comparison of HashMap, TreeMap, and List data structures with real-world examples and optimization techniques for asset management"
+      },
+      "https://www.freeformatter.com/indonesia-standards-code-snippets.html": {
+        "id": 38,
+        "publisher": "Free Formatter",
+        "url": "https://www.freeformatter.com/indonesia-standards-code-snippets.html",
+        "title": "Indonesia - Formatting standards & code snippets",
+        "info": "Indonesian standards for currency formatting, date formats, and locale-specific code examples for IDR localization"
+      }
+    },
+    "SMIAS Deployment Architecture and Production Readiness Plan": {
+      "https://itif.org/publications/2025/06/09/indonesia-data-localization-regulation/": {
+        "id": 40,
+        "publisher": "ITIF",
+        "url": "https://itif.org/publications/2025/06/09/indonesia-data-localization-regulation/",
+        "title": "Indonesia's Data Localization Regulation",
+        "info": "Detailed information about Government Regulation No. 71 (GR71) for data localization requirements, compliance obligations, and penalties for non-compliance in Indonesia"
+      },
+      "https://www.sei.cmu.edu/library/attribute-driven-design-method-collection/": {
+        "id": 41,
+        "publisher": "SEI Carnegie Mellon",
+        "url": "https://www.sei.cmu.edu/library/attribute-driven-design-method-collection/",
+        "title": "Attribute-Driven Design (ADD) Method Collection",
+        "info": "Official methodology documentation for architectural design patterns and quality attribute-driven development"
+      },
+      "https://www.redhat.com/en/topics/containers/what-is-container-orchestration": {
+        "id": 42,
+        "publisher": "Red Hat",
+        "url": "https://www.redhat.com/en/topics/containers/what-is-container-orchestration",
+        "title": "What is Container Orchestration?",
+        "info": "Comprehensive guide to container orchestration fundamentals, benefits, and implementation strategies"
+      },
+      "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/microservices": {
+        "id": 43,
+        "publisher": "Microsoft",
+        "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/microservices",
+        "title": "Microservices Architecture Style",
+        "info": "Microsoft's official guidance on microservices architecture patterns, deployment strategies, and best practices"
+      },
+      "https://www.google.com/cloud/products/compute": {
+        "id": 44,
+        "publisher": "Google Cloud",
+        "url": "https://www.google.com/cloud/products/compute",
+        "title": "Google Cloud Compute Engine Pricing",
+        "info": "Current pricing structures and instance types for cloud compute resources in Southeast Asia region"
+      },
+      "https://aws.amazon.com/ec2/pricing/": {
+        "id": 45,
+        "publisher": "Amazon Web Services",
+        "url": "https://aws.amazon.com/ec2/pricing/",
+        "title": "Amazon EC2 Pricing",
+        "info": "Detailed pricing information for EC2 instances, data transfer, and regional costs for Singapore and Jakarta regions"
+      },
+      "https://azure.microsoft.com/en-us/pricing/calculator/": {
+        "id": 46,
+        "publisher": "Microsoft Azure",
+        "url": "https://azure.microsoft.com/en-us/pricing/calculator/",
+        "title": "Azure Pricing Calculator",
+        "info": "Tool for estimating Azure infrastructure costs including compute, storage, and networking in Southeast Asia"
+      },
+      "https://learn.microsoft.com/en-us/azure/well-architected/security/encryption": {
+        "id": 47,
+        "publisher": "Microsoft",
+        "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/encryption",
+        "title": "Architecture Strategies for Data Encryption",
+        "info": "Best practices for implementing data encryption at rest and in transit for cloud applications"
+      },
+      "https://www.paloaltonetworks.com/cyberpedia/automating-vulnerability-management": {
+        "id": 48,
+        "publisher": "Palo Alto Networks",
+        "url": "https://www.paloaltonetworks.com/cyberpedia/automating-vulnerability-management",
+        "title": "How to Automate Vulnerability Management",
+        "info": "Comprehensive guide to automated vulnerability scanning, patch management, and security posture monitoring"
+      },
+      "https://www.nccoe.nist.gov/projects/implementing-zero-trust-architecture": {
+        "id": 49,
+        "publisher": "NIST",
+        "url": "https://www.nccoe.nist.gov/projects/implementing-zero-trust-architecture",
+        "title": "Implementing Zero Trust Architecture",
+        "info": "NIST Cybersecurity Practice Guide for implementing zero-trust security architecture in enterprise environments"
+      }
+    }
+  }
+}
